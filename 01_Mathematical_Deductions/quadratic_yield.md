@@ -30,22 +30,4 @@ $$
 Y^2 = \mathbf{s}^T \left(B^2 \mathbf{C}^T \mathbf{C}\right) \mathbf{s}
 $$
 
-Since the deviatoric stress vector is obtained by projecting the Cauchy stress vector $\boldsymbol{\sigma}$ via the deviatoric projection matrix $\mathbf{P}$ (i.e., $\mathbf{s} = \mathbf{P}\boldsymbol{\sigma}$), substituting $\mathbf{s}$ yields:
-
-$$
-Y^2 = \boldsymbol{\sigma}^T \mathbf{P}^T \left(B^2 \mathbf{C}^T \mathbf{C}\right) \mathbf{P}\boldsymbol{\sigma}
-$$
-
-Finally, separating the normal stress components from the in-plane shear component under plane-stress conditions (and noting that the normal projection matrix is symmetric), the yield criterion decouples into:
-
-$$
-Y^2 = \boldsymbol{\sigma}_n^T \underbrace{\left(\mathbf{P}_n \mathbf{H} \mathbf{P}_n\right)}_{\mathbf{Q}_{\mathrm{eff,n}}} \boldsymbol{\sigma}_n + q_{66}\sigma_{xy}^2
-$$
-
-where:
-
-$$
-\mathbf{H} = B^2 \mathbf{C}_n^T \mathbf{C}_n, \qquad \mathbf{P}_n = \frac{1}{3}\begin{bmatrix} 2 & -1 & -1 \\ -1 & 2 & -1 \\ -1 & -1 & 2 \end{bmatrix}, \qquad q_{66} = 2B^2 C_{66}^2
-$$
-
 
