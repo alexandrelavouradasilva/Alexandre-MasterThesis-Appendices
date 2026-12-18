@@ -32,14 +32,4 @@ Substituting this back into the squared yield condition gives the quadratic form
 
 $$Y^2 = \mathbf{s}^T \left(B^2 \mathbf{C}^T \mathbf{C}\right) \mathbf{s}$$
 
-Because the deviatoric stress vector is obtained by projecting the Cauchy stress vector $\boldsymbol{\sigma}$ via the deviatoric projector $\mathbf{P}$ ($\mathbf{s} = \mathbf{P}\boldsymbol{\sigma}$, where $\mathbf{P} = \operatorname{blkdiag}(\mathbf{P}_n, \mathbf{I}_3)$), substituting $\mathbf{s}$ yields:
 
-$$Y^2 = \boldsymbol{\sigma}^T \mathbf{P}^T \left(B^2 \mathbf{C}^T \mathbf{C}\right) \mathbf{P}\boldsymbol{\sigma}$$
-
-Finally, separating the normal block $\boldsymbol{\sigma}_n = [\sigma_{xx}, \sigma_{yy}, \sigma_{zz}]^T$ from the shear terms under plane-stress conditions ($\sigma_{zz} = \sigma_{xz} = \sigma_{yz} = 0$), and noting that $\mathbf{P}_n$ is symmetric ($\mathbf{P}_n^T = \mathbf{P}_n$), the yield criterion decouples into:
-
-$$Y^2 = \boldsymbol{\sigma}_n^T \underbrace{\left(\mathbf{P}_n \mathbf{H} \mathbf{P}_n\right)}_{\mathbf{Q}_{\mathrm{eff,n}}} \boldsymbol{\sigma}_n + q_{66}\sigma_{xy}^2$$
-
-where:
-
-$$\mathbf{H} = B^2 \mathbf{C}_n^T \mathbf{C}_n, \qquad \mathbf{P}_n = \frac{1}{3}\begin{bmatrix} 2 & -1 & -1 \\ -1 & 2 & -1 \\ -1 & -1 & 2 \end{bmatrix}, \qquad q_{66} = 2B^2 C_{66}^2$$
